@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="fr"> 
+<head>
+    <meta charset="utf-8"/> 
+    <meta name="viewport" content="width=device-width, initial-scale=1"/> 
+    <title>Quizz - Mon site personnel</title> 
+    <link rel="stylesheet" href="css/style.css"/> 
+    <script src="js/quizz.js"></script>
+</head>
+<body>
+
+    <header id="haut">
+        <h1><a href="index.html">NERMINE CHERMITI</a></h1>
+    </header>
+
+    <nav>
+        <ul>
+                <li><a href="index.html">ACCUEIL</a></li>
+                <li><a href="#">MON PARCOURS &#9662;</a>
+                    <ul>
+                        <li><a href="parcours.html">Parcours académique</a></li>
+                        <li><a href="stages.html">Stages</a></li>
+                        <li><a href="manifestations.html">Événements</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">MON TRAVAIL &#9662;</a>
+                    <ul>
+                        <li><a href="competences.html">Compétences</a></li>
+                        <li><a href="matieres.html">Matières &amp; TP</a></li>
+                        <li><a href="quizz.html">Quizz</a></li>
+                    </ul>
+                </li>
+                <li><a href="passions.html">PASSIONS</a></li>
+                <li><a href="#">CONTACT &#9662;</a>
+                    <ul>
+                        <li><a href="contact.html">Écrire un message</a></li>
+                        <li><a href="temoignage.html">Témoignage IIT</a></li>
+                    </ul>
+                </li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>QUIZZ : HTML, CSS ET JAVASCRIPT</h2>
+            <p>Réponds aux 11 questions puis clique sur <strong>Valider</strong> pour connaître ta note.</p>
+
+            <form name="formQuizz">
+                <fieldset>
+                    <legend>Les questions</legend>
+                <div class="question">
+                    <p>1. Que signifie HTML ?</p>
+                    <input type="radio" name="q1" id="q1_0" value="0"/>
+                    <label for="q1_0">HyperText Markup Language</label><br/>
+                    <input type="radio" name="q1" id="q1_1" value="1"/>
+                    <label for="q1_1">High Tech Modern Language</label><br/>
+                    <input type="radio" name="q1" id="q1_2" value="2"/>
+                    <label for="q1_2">HyperText Making Links</label><br/>
+                    <input type="radio" name="q1" id="q1_3" value="3"/>
+                    <label for="q1_3">Home Tool Markup Language</label><br/>
+                </div>
+                <div class="question">
+                    <p>2. Quelle balise HTML5 définit le menu de navigation ?</p>
+                    <input type="radio" name="q2" id="q2_0" value="0"/>
+                    <label for="q2_0">&lt;menu&gt;</label><br/>
+                    <input type="radio" name="q2" id="q2_1" value="1"/>
+                    <label for="q2_1">&lt;nav&gt;</label><br/>
+                    <input type="radio" name="q2" id="q2_2" value="2"/>
+                    <label for="q2_2">&lt;header&gt;</label><br/>
+                    <input type="radio" name="q2" id="q2_3" value="3"/>
+                    <label for="q2_3">&lt;aside&gt;</label><br/>
+                </div>
+                <div class="question">
+                    <p>3. Quelle balise permet d'insérer une image ?</p>
+                    <input type="radio" name="q3" id="q3_0" value="0"/>
+                    <label for="q3_0">&lt;image&gt;</label><br/>
+                    <input type="radio" name="q3" id="q3_1" value="1"/>
+                    <label for="q3_1">&lt;picture&gt;</label><br/>
+                    <input type="radio" name="q3" id="q3_2" value="2"/>
+                    <label for="q3_2">&lt;img&gt;</label><br/>
+                    <input type="radio" name="q3" id="q3_3" value="3"/>
+                    <label for="q3_3">&lt;src&gt;</label><br/>
+                </div>
+                <div class="question">
+                    <p>4. Quel attribut donne la destination d'un lien &lt;a&gt; ?</p>
+                    <input type="radio" name="q4" id="q4_0" value="0"/>
+                    <label for="q4_0">src</label><br/>
+                    <input type="radio" name="q4" id="q4_1" value="1"/>
+                    <label for="q4_1">href</label><br/>
+                    <input type="radio" name="q4" id="q4_2" value="2"/>
+                    <label for="q4_2">link</label><br/>
+                    <input type="radio" name="q4" id="q4_3" value="3"/>
+                    <label for="q4_3">target</label><br/>
+                </div>
+                <div class="question">
+                    <p>5. Que signifie CSS ?</p>
+                    <input type="radio" name="q5" id="q5_0" value="0"/>
+                    <label for="q5_0">Cascading Style Sheets</label><br/>
+                    <input type="radio" name="q5" id="q5_1" value="1"/>
+                    <label for="q5_1">Creative Style System</label><br/>
+                    <input type="radio" name="q5" id="q5_2" value="2"/>
+                    <label for="q5_2">Computer Style Sheets</label><br/>
+                    <input type="radio" name="q5" id="q5_3" value="3"/>
+                    <label for="q5_3">Colorful Style Sheets</label><br/>
+                </div>
+                <div class="question">
+                    <p>6. Quelle propriété CSS change la couleur du texte ?</p>
+                    <input type="radio" name="q6" id="q6_0" value="0"/>
+                    <label for="q6_0">background-color</label><br/>
+                    <input type="radio" name="q6" id="q6_1" value="1"/>
+                    <label for="q6_1">font-style</label><br/>
+                    <input type="radio" name="q6" id="q6_2" value="2"/>
+                    <label for="q6_2">color</label><br/>
+                    <input type="radio" name="q6" id="q6_3" value="3"/>
+                    <label for="q6_3">text-align</label><br/>
+                </div>
+                <div class="question">
+                    <p>7. Quel symbole précède le nom d'une classe en CSS ?</p>
+                    <input type="radio" name="q7" id="q7_0" value="0"/>
+                    <label for="q7_0"># (dièse)</label><br/>
+                    <input type="radio" name="q7" id="q7_1" value="1"/>
+                    <label for="q7_1">. (point)</label><br/>
+                    <input type="radio" name="q7" id="q7_2" value="2"/>
+                    <label for="q7_2">* (étoile)</label><br/>
+                    <input type="radio" name="q7" id="q7_3" value="3"/>
+                    <label for="q7_3">&amp; (esperluette)</label><br/>
+                </div>
+                <div class="question">
+                    <p>8. Quelle méthode JavaScript affiche une boîte de message ?</p>
+                    <input type="radio" name="q8" id="q8_0" value="0"/>
+                    <label for="q8_0">alert()</label><br/>
+                    <input type="radio" name="q8" id="q8_1" value="1"/>
+                    <label for="q8_1">write()</label><br/>
+                    <input type="radio" name="q8" id="q8_2" value="2"/>
+                    <label for="q8_2">message()</label><br/>
+                    <input type="radio" name="q8" id="q8_3" value="3"/>
+                    <label for="q8_3">print()</label><br/>
+                </div>
+                <div class="question">
+                    <p>9. Quel mot-clé sert à déclarer une variable en JavaScript ?</p>
+                    <input type="radio" name="q9" id="q9_0" value="0"/>
+                    <label for="q9_0">int</label><br/>
+                    <input type="radio" name="q9" id="q9_1" value="1"/>
+                    <label for="q9_1">dim</label><br/>
+                    <input type="radio" name="q9" id="q9_2" value="2"/>
+                    <label for="q9_2">var</label><br/>
+                    <input type="radio" name="q9" id="q9_3" value="3"/>
+                    <label for="q9_3">string</label><br/>
+                </div>
+                <div class="question">
+                    <p>10. Quelle méthode retourne un élément à partir de son id ?</p>
+                    <input type="radio" name="q10" id="q10_0" value="0"/>
+                    <label for="q10_0">getElementById()</label><br/>
+                    <input type="radio" name="q10" id="q10_1" value="1"/>
+                    <label for="q10_1">getElement()</label><br/>
+                    <input type="radio" name="q10" id="q10_2" value="2"/>
+                    <label for="q10_2">findById()</label><br/>
+                    <input type="radio" name="q10" id="q10_3" value="3"/>
+                    <label for="q10_3">selectId()</label><br/>
+                </div>
+
+                <div class="question">
+                    <p>11. Quels sont des langages utilisés pour créer un site web ? (plusieurs réponses)</p>
+                    <input type="checkbox" name="q11" id="q11_0" value="0"/> <label for="q11_0">HTML</label><br/>
+                    <input type="checkbox" name="q11" id="q11_1" value="1"/> <label for="q11_1">CSS</label><br/>
+                    <input type="checkbox" name="q11" id="q11_2" value="2"/> <label for="q11_2">JavaScript</label><br/>
+                    <input type="checkbox" name="q11" id="q11_3" value="3"/> <label for="q11_3">Photoshop</label><br/>
+                </div>
+                </fieldset>
+
+                <input type="button" value="Valider" id="btnValider"/>
+                <input type="reset" value="Recommencer"/>
+            </form>
+
+            <div id="resultat"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><a href="#haut">&uarr; RETOUR EN HAUT</a></p>
+        <p>Nermine CHERMITI - Étudiante en Génie Informatique - <a href="mailto:nerminchermiti581@gmail.com">nerminchermiti581@gmail.com</a> - Sfax</p>
+        <p>&copy; 2026 - IIT, Programmation Web I - tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
